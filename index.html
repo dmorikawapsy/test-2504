@@ -273,7 +273,7 @@
         <div class="left-align">
           <h3>研究参加のために認証コードを入力してください。</h3>
           <p>入力の際は、半角アルファベット・半角数字を使用してください。<br>コードが正常に確認できましたら、次の画面へ移動します。</p>
-          <input id="authInput" type="text" placeholder="コードを入力"
+          <input id="authInput" type="text" placeholder="本サイトはテスト用です"
             style="width: 200px; height: 25px; font-size: 16px; display: block; margin: 0 auto;" />
           <div style="text-align: center; margin-top: 20px;">
             <button id="authNextBtn">次へ</button>
@@ -291,7 +291,7 @@
           const code = authInput.value.trim();
 
           // --- 認証コード一致判定（未入力も不一致扱い） ---
-          if (code !== "dmp937402") {
+          if (code !== "dmpsy-test-2504") {
             alert(
               "認証コードが正しくありません。ご確認のうえ、再度ご入力ください。",
             );
@@ -420,7 +420,7 @@
     const saveDataNotConsented = {
       type: jsPsychPipe,
       action: "save",
-      experiment_id: "MQNa3GItDRY7", // DataPipeよりIDを取得
+      experiment_id: "＿＿＿", // DataPipeよりIDを取得
       filename: filenameNotConsented,
       data_string: () => jsPsych.data.get().csv(),
     };
@@ -1314,7 +1314,7 @@
     const saveData = {
       type: jsPsychPipe,
       action: "save",
-      experiment_id: "MQNa3GItDRY7",
+      experiment_id: "＿＿＿",
       filename: filename,
       data_string: () => jsPsych.data.get().csv(),
     };
